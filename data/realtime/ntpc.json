@@ -2,29 +2,29 @@
   "city": "ntpc",
   "cityName": "新北市",
   "tier": 1,
-  "fetchedAt": "2026-11-29T09:53:03.822Z",
+  "fetchedAt": "2026-11-29T18:31:25.092Z",
   "sourceUpdatedAt": null,
   "vehicles": [
     {
       "normalized": {
-        "lineId": "234015",
-        "plateNumber": "AAC-293",
-        "reportedAt": "2026-11-29T14:02:53+08:00",
+        "lineId": "224011",
+        "plateNumber": "BWM-8121",
+        "reportedAt": "2026-11-29T20:36:38+08:00",
         "location": {
-          "lat": 25.0038566666667,
-          "lng": 121.513765,
-          "address": "新北市中和區永貞路262巷1號"
+          "lat": 25.108185,
+          "lng": 121.809473333333,
+          "address": "新北市瑞芳區明燈路二段46號"
         }
       },
       "raw": {
-        "lineid": "234015",
-        "car": "AAC-293",
-        "time": "2026/11/29 14:02:53",
-        "location": "新北市中和區永貞路262巷1號",
-        "longitude": "121.513765",
-        "latitude": "25.0038566666667",
-        "cityid": "6500400",
-        "cityname": "永和區"
+        "lineid": "224011",
+        "car": "BWM-8121",
+        "time": "2026/11/29 20:36:38",
+        "location": "新北市瑞芳區明燈路二段46號",
+        "longitude": "121.809473333333",
+        "latitude": "25.108185",
+        "cityid": "6501200",
+        "cityname": "瑞芳區"
       }
     }
   ]
