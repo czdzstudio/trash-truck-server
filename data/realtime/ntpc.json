@@ -2,29 +2,29 @@
   "city": "ntpc",
   "cityName": "新北市",
   "tier": 1,
-  "fetchedAt": "2026-12-05T23:51:11.109Z",
+  "fetchedAt": "2026-12-06T05:58:34.208Z",
   "sourceUpdatedAt": null,
   "vehicles": [
     {
       "normalized": {
-        "lineId": "251010",
-        "plateNumber": "413-VK",
-        "reportedAt": "2026-12-05T23:00:22+08:00",
+        "lineId": "239008",
+        "plateNumber": "891-R6",
+        "reportedAt": "2026-12-06T10:55:05+08:00",
         "location": {
-          "lat": 25.1814366666667,
-          "lng": 121.419575,
-          "address": "新北市淡水區中正路二段31號"
+          "lat": 24.9417166666667,
+          "lng": 121.348476666667,
+          "address": "新北市鶯歌區環河路91號"
         }
       },
       "raw": {
-        "lineid": "251010",
-        "car": "413-VK",
-        "time": "2026/12/05 23:00:22",
-        "location": "新北市淡水區中正路二段31號",
-        "longitude": "121.419575",
-        "latitude": "25.1814366666667",
-        "cityid": "6501000",
-        "cityname": "淡水區"
+        "lineid": "239008",
+        "car": "891-R6",
+        "time": "2026/12/06 10:55:05",
+        "location": "新北市鶯歌區環河路91號",
+        "longitude": "121.348476666667",
+        "latitude": "24.9417166666667",
+        "cityid": "6500800",
+        "cityname": "鶯歌區"
       }
     }
   ]
