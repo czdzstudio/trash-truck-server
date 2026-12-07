@@ -2,117 +2,29 @@
   "city": "ntpc",
   "cityName": "新北市",
   "tier": 1,
-  "fetchedAt": "2026-12-07T04:00:06.331Z",
+  "fetchedAt": "2026-12-07T15:01:03.350Z",
   "sourceUpdatedAt": null,
   "vehicles": [
     {
       "normalized": {
-        "lineId": "234044",
-        "plateNumber": "AAC-293",
-        "reportedAt": "2026-12-07T11:59:07+08:00",
+        "lineId": "251003",
+        "plateNumber": "KEU-3217",
+        "reportedAt": "2026-12-07T22:54:48+08:00",
         "location": {
-          "lat": 25.00997,
-          "lng": 121.526263333333,
-          "address": "新北市永和區福和路1號"
+          "lat": 25.1811383333333,
+          "lng": 121.419686666667,
+          "address": "新北市淡水區中正路二段18號"
         }
       },
       "raw": {
-        "lineid": "234044",
-        "car": "AAC-293",
-        "time": "2026/12/07 11:59:07",
-        "location": "新北市永和區福和路1號",
-        "longitude": "121.526263333333",
-        "latitude": "25.00997",
-        "cityid": "6500400",
-        "cityname": "永和區"
-      }
-    },
-    {
-      "normalized": {
-        "lineId": "247003",
-        "plateNumber": "KEJ-3259",
-        "reportedAt": "2026-12-07T11:58:58+08:00",
-        "location": {
-          "lat": 25.081045,
-          "lng": 121.448805,
-          "address": "新北市五股區中興路三段2巷10號"
-        }
-      },
-      "raw": {
-        "lineid": "247003",
-        "car": "KEJ-3259",
-        "time": "2026/12/07 11:58:58",
-        "location": "新北市五股區中興路三段2巷10號",
-        "longitude": "121.448805",
-        "latitude": "25.081045",
-        "cityid": "6501400",
-        "cityname": "蘆洲區"
-      }
-    },
-    {
-      "normalized": {
-        "lineId": "227003",
-        "plateNumber": "KEU-5212",
-        "reportedAt": "2026-12-07T11:59:11+08:00",
-        "location": {
-          "lat": 25.0255533333333,
-          "lng": 121.873406666667,
-          "address": "新北市雙溪區魚行里坤溪17-1號"
-        }
-      },
-      "raw": {
-        "lineid": "227003",
-        "car": "KEU-5212",
-        "time": "2026/12/07 11:59:11",
-        "location": "新北市雙溪區魚行里坤溪17-1號",
-        "longitude": "121.873406666667",
-        "latitude": "25.0255533333333",
-        "cityid": "6502500",
-        "cityname": "雙溪區"
-      }
-    },
-    {
-      "normalized": {
-        "lineId": "242025",
-        "plateNumber": "362-BY",
-        "reportedAt": "2026-12-07T11:59:03+08:00",
-        "location": {
-          "lat": 25.0381766666667,
-          "lng": 121.435375,
-          "address": "新北市新莊區中正路508巷35弄66-16號"
-        }
-      },
-      "raw": {
-        "lineid": "242025",
-        "car": "362-BY",
-        "time": "2026/12/07 11:59:03",
-        "location": "新北市新莊區中正路508巷35弄66-16號",
-        "longitude": "121.435375",
-        "latitude": "25.0381766666667",
-        "cityid": "6500500",
-        "cityname": "新莊區"
-      }
-    },
-    {
-      "normalized": {
-        "lineId": "235027",
-        "plateNumber": "KEQ-0333",
-        "reportedAt": "2026-12-07T11:58:50+08:00",
-        "location": {
-          "lat": 24.9913666666667,
-          "lng": 121.48496,
-          "address": "新北市中和區員山路36巷16-3號"
-        }
-      },
-      "raw": {
-        "lineid": "235027",
-        "car": "KEQ-0333",
-        "time": "2026/12/07 11:58:50",
-        "location": "新北市中和區員山路36巷16-3號",
-        "longitude": "121.48496",
-        "latitude": "24.9913666666667",
-        "cityid": "6500300",
-        "cityname": "中和區"
+        "lineid": "251003",
+        "car": "KEU-3217",
+        "time": "2026/12/07 22:54:48",
+        "location": "新北市淡水區中正路二段18號",
+        "longitude": "121.419686666667",
+        "latitude": "25.1811383333333",
+        "cityid": "6501000",
+        "cityname": "淡水區"
       }
     }
   ]
