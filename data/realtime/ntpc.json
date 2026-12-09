@@ -2,29 +2,29 @@
   "city": "ntpc",
   "cityName": "新北市",
   "tier": 1,
-  "fetchedAt": "2026-12-09T01:59:43.242Z",
+  "fetchedAt": "2026-12-09T14:38:41.160Z",
   "sourceUpdatedAt": null,
   "vehicles": [
     {
       "normalized": {
-        "lineId": "251003",
-        "plateNumber": "KEU-3217",
-        "reportedAt": "2026-12-08T23:01:07+08:00",
+        "lineId": "224011",
+        "plateNumber": "BWM-8121",
+        "reportedAt": "2026-12-09T20:30:59+08:00",
         "location": {
-          "lat": 25.18115,
-          "lng": 121.419683333333,
-          "address": "新北市淡水區中正路二段18號"
+          "lat": 25.10825,
+          "lng": 121.809431666667,
+          "address": "新北市瑞芳區明燈路二段44-1號"
         }
       },
       "raw": {
-        "lineid": "251003",
-        "car": "KEU-3217",
-        "time": "2026/12/08 23:01:07",
-        "location": "新北市淡水區中正路二段18號",
-        "longitude": "121.419683333333",
-        "latitude": "25.18115",
-        "cityid": "6501000",
-        "cityname": "淡水區"
+        "lineid": "224011",
+        "car": "BWM-8121",
+        "time": "2026/12/09 20:30:59",
+        "location": "新北市瑞芳區明燈路二段44-1號",
+        "longitude": "121.809431666667",
+        "latitude": "25.10825",
+        "cityid": "6501200",
+        "cityname": "瑞芳區"
       }
     }
   ]
