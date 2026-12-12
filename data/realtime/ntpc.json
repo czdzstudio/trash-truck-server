@@ -2,95 +2,29 @@
   "city": "ntpc",
   "cityName": "新北市",
   "tier": 1,
-  "fetchedAt": "2026-12-12T04:24:57.737Z",
+  "fetchedAt": "2026-12-12T19:56:57.376Z",
   "sourceUpdatedAt": null,
   "vehicles": [
     {
       "normalized": {
-        "lineId": "234084",
-        "plateNumber": "KEE-1022",
-        "reportedAt": "2026-12-12T12:23:22+08:00",
+        "lineId": "251003",
+        "plateNumber": "KEU-3217",
+        "reportedAt": "2026-12-12T22:57:49+08:00",
         "location": {
-          "lat": 25.01024,
-          "lng": 121.524796666667,
-          "address": "新北市永和區豫溪街217巷23號"
+          "lat": 25.181155,
+          "lng": 121.419703333333,
+          "address": "新北市淡水區中正路二段18號"
         }
       },
       "raw": {
-        "lineid": "234084",
-        "car": "KEE-1022",
-        "time": "2026/12/12 12:23:22",
-        "location": "新北市永和區豫溪街217巷23號",
-        "longitude": "121.524796666667",
-        "latitude": "25.01024",
-        "cityid": "6500400",
-        "cityname": "永和區"
-      }
-    },
-    {
-      "normalized": {
-        "lineId": "234025",
-        "plateNumber": "BWM-8152",
-        "reportedAt": "2026-12-12T12:23:13+08:00",
-        "location": {
-          "lat": 25.0098833333333,
-          "lng": 121.526453333333,
-          "address": "新北市永和區福和路1號"
-        }
-      },
-      "raw": {
-        "lineid": "234025",
-        "car": "BWM-8152",
-        "time": "2026/12/12 12:23:13",
-        "location": "新北市永和區福和路1號",
-        "longitude": "121.526453333333",
-        "latitude": "25.0098833333333",
-        "cityid": "6500400",
-        "cityname": "永和區"
-      }
-    },
-    {
-      "normalized": {
-        "lineId": "228004",
-        "plateNumber": "KEV-0712",
-        "reportedAt": "2026-12-12T12:23:11+08:00",
-        "location": {
-          "lat": 25.0207416666667,
-          "lng": 121.896985,
-          "address": "新北市貢寮區貢寮里長泰路13號"
-        }
-      },
-      "raw": {
-        "lineid": "228004",
-        "car": "KEV-0712",
-        "time": "2026/12/12 12:23:11",
-        "location": "新北市貢寮區貢寮里長泰路13號",
-        "longitude": "121.896985",
-        "latitude": "25.0207416666667",
-        "cityid": "6502600",
-        "cityname": "貢寮區"
-      }
-    },
-    {
-      "normalized": {
-        "lineId": "228005",
-        "plateNumber": "KEL-5003",
-        "reportedAt": "2026-12-12T12:23:16+08:00",
-        "location": {
-          "lat": 25.0041333333333,
-          "lng": 122.001096666667,
-          "address": "新北市貢寮區福連里蓬萊街2-3號"
-        }
-      },
-      "raw": {
-        "lineid": "228005",
-        "car": "KEL-5003",
-        "time": "2026/12/12 12:23:16",
-        "location": "新北市貢寮區福連里蓬萊街2-3號",
-        "longitude": "122.001096666667",
-        "latitude": "25.0041333333333",
-        "cityid": "6502600",
-        "cityname": "貢寮區"
+        "lineid": "251003",
+        "car": "KEU-3217",
+        "time": "2026/12/12 22:57:49",
+        "location": "新北市淡水區中正路二段18號",
+        "longitude": "121.419703333333",
+        "latitude": "25.181155",
+        "cityid": "6501000",
+        "cityname": "淡水區"
       }
     }
   ]
