@@ -2,227 +2,3153 @@
   "city": "ntpc",
   "cityName": "新北市",
   "tier": 1,
-  "fetchedAt": "2026-12-18T00:20:10.124Z",
+  "fetchedAt": "2026-12-18T05:44:56.169Z",
   "sourceUpdatedAt": null,
   "vehicles": [
     {
       "normalized": {
+        "lineId": "234028",
+        "plateNumber": "148-BY",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 24.998105,
+          "lng": 121.523548333333,
+          "address": "新北市永和區四維街111號"
+        }
+      },
+      "raw": {
+        "lineid": "234028",
+        "car": "148-BY",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市永和區四維街111號",
+        "longitude": "121.523548333333",
+        "latitude": "24.998105",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234005",
+        "plateNumber": "KEV-8227",
+        "reportedAt": "2026-12-18T13:44:07+08:00",
+        "location": {
+          "lat": 25.005585,
+          "lng": 121.513128333333,
+          "address": "新北市永和區永和路一段42號"
+        }
+      },
+      "raw": {
+        "lineid": "234005",
+        "car": "KEV-8227",
+        "time": "2026/12/18 13:44:07",
+        "location": "新北市永和區永和路一段42號",
+        "longitude": "121.513128333333",
+        "latitude": "25.005585",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234078",
+        "plateNumber": "298-R6",
+        "reportedAt": "2026-12-18T13:43:52+08:00",
+        "location": {
+          "lat": 25.0048666666667,
+          "lng": 121.523063333333,
+          "address": "新北市永和區永亨路98號"
+        }
+      },
+      "raw": {
+        "lineid": "234078",
+        "car": "298-R6",
+        "time": "2026/12/18 13:43:52",
+        "location": "新北市永和區永亨路98號",
+        "longitude": "121.523063333333",
+        "latitude": "25.0048666666667",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234044",
+        "plateNumber": "KEQ-0336",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 25.0028416666667,
+          "lng": 121.524081666667,
+          "address": "新北市永和區永利路125號"
+        }
+      },
+      "raw": {
+        "lineid": "234044",
+        "car": "KEQ-0336",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市永和區永利路125號",
+        "longitude": "121.524081666667",
+        "latitude": "25.0028416666667",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234001",
+        "plateNumber": "KEU-6110",
+        "reportedAt": "2026-12-18T13:44:04+08:00",
+        "location": {
+          "lat": 25.0077916666667,
+          "lng": 121.514,
+          "address": "新北市永和區永和路一段118號"
+        }
+      },
+      "raw": {
+        "lineid": "234001",
+        "car": "KEU-6110",
+        "time": "2026/12/18 13:44:04",
+        "location": "新北市永和區永和路一段118號",
+        "longitude": "121.514",
+        "latitude": "25.0077916666667",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234040",
+        "plateNumber": "KEJ-6632",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 25.0005366666667,
+          "lng": 121.506676666667,
+          "address": "新北市永和區中和路305巷4弄1號"
+        }
+      },
+      "raw": {
+        "lineid": "234040",
+        "car": "KEJ-6632",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市永和區中和路305巷4弄1號",
+        "longitude": "121.506676666667",
+        "latitude": "25.0005366666667",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234068",
+        "plateNumber": "KEE-1021",
+        "reportedAt": "2026-12-18T13:44:07+08:00",
+        "location": {
+          "lat": 25.013685,
+          "lng": 121.518396666667,
+          "address": "新北市永和區竹林路55號"
+        }
+      },
+      "raw": {
+        "lineid": "234068",
+        "car": "KEE-1021",
+        "time": "2026/12/18 13:44:07",
+        "location": "新北市永和區竹林路55號",
+        "longitude": "121.518396666667",
+        "latitude": "25.013685",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234062",
+        "plateNumber": "KEJ-6635",
+        "reportedAt": "2026-12-18T13:43:52+08:00",
+        "location": {
+          "lat": 25.002365,
+          "lng": 121.519103333333,
+          "address": "新北市永和區秀朗路一段192巷6弄1號"
+        }
+      },
+      "raw": {
+        "lineid": "234062",
+        "car": "KEJ-6635",
+        "time": "2026/12/18 13:43:52",
+        "location": "新北市永和區秀朗路一段192巷6弄1號",
+        "longitude": "121.519103333333",
+        "latitude": "25.002365",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234048",
+        "plateNumber": "KEJ-3260",
+        "reportedAt": "2026-12-18T13:44:01+08:00",
+        "location": {
+          "lat": 25.0147966666667,
+          "lng": 121.508601666667,
+          "address": "新北市永和區保安路79號"
+        }
+      },
+      "raw": {
+        "lineid": "234048",
+        "car": "KEJ-3260",
+        "time": "2026/12/18 13:44:01",
+        "location": "新北市永和區保安路79號",
+        "longitude": "121.508601666667",
+        "latitude": "25.0147966666667",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234015",
+        "plateNumber": "745-BX",
+        "reportedAt": "2026-12-18T13:43:52+08:00",
+        "location": {
+          "lat": 25.0161083333333,
+          "lng": 121.51599,
+          "address": "新北市永和區永和路二段299號"
+        }
+      },
+      "raw": {
+        "lineid": "234015",
+        "car": "745-BX",
+        "time": "2026/12/18 13:43:52",
+        "location": "新北市永和區永和路二段299號",
+        "longitude": "121.51599",
+        "latitude": "25.0161083333333",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234052",
+        "plateNumber": "KEA-2590",
+        "reportedAt": "2026-12-18T13:43:55+08:00",
+        "location": {
+          "lat": 25.0144466666667,
+          "lng": 121.519536666667,
+          "address": "新北市永和區竹林路39巷28弄11號"
+        }
+      },
+      "raw": {
+        "lineid": "234052",
+        "car": "KEA-2590",
+        "time": "2026/12/18 13:43:55",
+        "location": "新北市永和區竹林路39巷28弄11號",
+        "longitude": "121.519536666667",
+        "latitude": "25.0144466666667",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234012",
+        "plateNumber": "KEA-2591",
+        "reportedAt": "2026-12-18T13:43:51+08:00",
+        "location": {
+          "lat": 25.01226,
+          "lng": 121.509486666667,
+          "address": "新北市永和區仁愛路217號"
+        }
+      },
+      "raw": {
+        "lineid": "234012",
+        "car": "KEA-2591",
+        "time": "2026/12/18 13:43:51",
+        "location": "新北市永和區仁愛路217號",
+        "longitude": "121.509486666667",
+        "latitude": "25.01226",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234084",
+        "plateNumber": "KEE-1022",
+        "reportedAt": "2026-12-18T13:43:52+08:00",
+        "location": {
+          "lat": 25.0054233333333,
+          "lng": 121.518788333333,
+          "address": "新北市永和區永利路46號"
+        }
+      },
+      "raw": {
+        "lineid": "234084",
+        "car": "KEE-1022",
+        "time": "2026/12/18 13:43:52",
+        "location": "新北市永和區永利路46號",
+        "longitude": "121.518788333333",
+        "latitude": "25.0054233333333",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234036",
+        "plateNumber": "KEG-2907",
+        "reportedAt": "2026-12-18T13:43:44+08:00",
+        "location": {
+          "lat": 24.99906,
+          "lng": 121.52653,
+          "address": "新北市永和區得和路426號"
+        }
+      },
+      "raw": {
+        "lineid": "234036",
+        "car": "KEG-2907",
+        "time": "2026/12/18 13:43:44",
+        "location": "新北市永和區得和路426號",
+        "longitude": "121.52653",
+        "latitude": "24.99906",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234010",
+        "plateNumber": "BZZ-8712",
+        "reportedAt": "2026-12-18T13:43:58+08:00",
+        "location": {
+          "lat": 25.0145583333333,
+          "lng": 121.509013333333,
+          "address": "新北市永和區保福路二段159巷2號"
+        }
+      },
+      "raw": {
+        "lineid": "234010",
+        "car": "BZZ-8712",
+        "time": "2026/12/18 13:43:58",
+        "location": "新北市永和區保福路二段159巷2號",
+        "longitude": "121.509013333333",
+        "latitude": "25.0145583333333",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234025",
+        "plateNumber": "BWM-8152",
+        "reportedAt": "2026-12-18T13:43:57+08:00",
+        "location": {
+          "lat": 25.0109266666667,
+          "lng": 121.50448,
+          "address": "新北市永和區保生路55-1號"
+        }
+      },
+      "raw": {
+        "lineid": "234025",
+        "car": "BWM-8152",
+        "time": "2026/12/18 13:43:57",
+        "location": "新北市永和區保生路55-1號",
+        "longitude": "121.50448",
+        "latitude": "25.0109266666667",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234022",
+        "plateNumber": "BWM-8153",
+        "reportedAt": "2026-12-18T13:43:48+08:00",
+        "location": {
+          "lat": 25.0096883333333,
+          "lng": 121.516515,
+          "address": "新北市永和區中正路605號"
+        }
+      },
+      "raw": {
+        "lineid": "234022",
+        "car": "BWM-8153",
+        "time": "2026/12/18 13:43:48",
+        "location": "新北市永和區中正路605號",
+        "longitude": "121.516515",
+        "latitude": "25.0096883333333",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234076",
+        "plateNumber": "969-R7",
+        "reportedAt": "2026-12-18T13:44:07+08:00",
+        "location": {
+          "lat": 24.9996166666667,
+          "lng": 121.51946,
+          "address": "新北市永和區民族街27巷11號"
+        }
+      },
+      "raw": {
+        "lineid": "234076",
+        "car": "969-R7",
+        "time": "2026/12/18 13:44:07",
+        "location": "新北市永和區民族街27巷11號",
+        "longitude": "121.51946",
+        "latitude": "24.9996166666667",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234072",
+        "plateNumber": "AAC-211",
+        "reportedAt": "2026-12-18T13:43:55+08:00",
+        "location": {
+          "lat": 25.0104016666667,
+          "lng": 121.522465,
+          "address": "新北市永和區豫溪街187巷1號"
+        }
+      },
+      "raw": {
+        "lineid": "234072",
+        "car": "AAC-211",
+        "time": "2026/12/18 13:43:55",
+        "location": "新北市永和區豫溪街187巷1號",
+        "longitude": "121.522465",
+        "latitude": "25.0104016666667",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234066",
+        "plateNumber": "AAC-212",
+        "reportedAt": "2026-12-18T13:43:51+08:00",
+        "location": {
+          "lat": 25.006665,
+          "lng": 121.507271666667,
+          "address": "新北市永和區中山路一段281巷2弄1號"
+        }
+      },
+      "raw": {
+        "lineid": "234066",
+        "car": "AAC-212",
+        "time": "2026/12/18 13:43:51",
+        "location": "新北市永和區中山路一段281巷2弄1號",
+        "longitude": "121.507271666667",
+        "latitude": "25.006665",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "234060",
+        "plateNumber": "AAC-295",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 24.9998833333333,
+          "lng": 121.517496666667,
+          "address": "新北市永和區中正路249號"
+        }
+      },
+      "raw": {
+        "lineid": "234060",
+        "car": "AAC-295",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市永和區中正路249號",
+        "longitude": "121.517496666667",
+        "latitude": "24.9998833333333",
+        "cityid": "6500400",
+        "cityname": "永和區"
+      }
+    },
+    {
+      "normalized": {
         "lineId": "244004",
         "plateNumber": "KEV-0025",
-        "reportedAt": "2026-12-18T08:19:17+08:00",
+        "reportedAt": "2026-12-18T13:43:56+08:00",
         "location": {
-          "lat": 25.0938316666667,
-          "lng": 121.379215,
-          "address": "新北市林口區中華路387號"
+          "lat": 25.07779,
+          "lng": 121.355526666667,
+          "address": "新北市林口區南勢街420-1號"
         }
       },
       "raw": {
         "lineid": "244004",
         "car": "KEV-0025",
-        "time": "2026/12/18 08:19:17",
-        "location": "新北市林口區中華路387號",
-        "longitude": "121.379215",
-        "latitude": "25.0938316666667",
+        "time": "2026/12/18 13:43:56",
+        "location": "新北市林口區南勢街420-1號",
+        "longitude": "121.355526666667",
+        "latitude": "25.07779",
         "cityid": "6501700",
         "cityname": "林口區"
       }
     },
     {
       "normalized": {
-        "lineId": "222004",
-        "plateNumber": "289-BY",
-        "reportedAt": "2026-12-18T08:19:27+08:00",
+        "lineId": "236074",
+        "plateNumber": "KEJ-6630",
+        "reportedAt": "2026-12-18T13:44:03+08:00",
         "location": {
-          "lat": 25.0096183333333,
-          "lng": 121.602886666667,
-          "address": "新北市深坑區萬福路81號"
+          "lat": 24.9618533333333,
+          "lng": 121.429933333333,
+          "address": "新北市土城區永寧路43號"
         }
       },
       "raw": {
-        "lineid": "222004",
-        "car": "289-BY",
-        "time": "2026/12/18 08:19:27",
-        "location": "新北市深坑區萬福路81號",
-        "longitude": "121.602886666667",
-        "latitude": "25.0096183333333",
-        "cityid": "6501800",
-        "cityname": "深坑區"
+        "lineid": "236074",
+        "car": "KEJ-6630",
+        "time": "2026/12/18 13:44:03",
+        "location": "新北市土城區永寧路43號",
+        "longitude": "121.429933333333",
+        "latitude": "24.9618533333333",
+        "cityid": "6501300",
+        "cityname": "土城區"
       }
     },
     {
       "normalized": {
-        "lineId": "231009",
+        "lineId": "236057",
+        "plateNumber": "KEJ-6631",
+        "reportedAt": "2026-12-18T13:43:53+08:00",
+        "location": {
+          "lat": 24.9798,
+          "lng": 121.438548333333,
+          "address": "新北市土城區城林路6巷80號"
+        }
+      },
+      "raw": {
+        "lineid": "236057",
+        "car": "KEJ-6631",
+        "time": "2026/12/18 13:43:53",
+        "location": "新北市土城區城林路6巷80號",
+        "longitude": "121.438548333333",
+        "latitude": "24.9798",
+        "cityid": "6501300",
+        "cityname": "土城區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231006",
+        "plateNumber": "001-UM",
+        "reportedAt": "2026-12-18T13:43:59+08:00",
+        "location": {
+          "lat": 24.95582,
+          "lng": 121.538813333333,
+          "address": "新北市新店區文中路38號"
+        }
+      },
+      "raw": {
+        "lineid": "231006",
+        "car": "001-UM",
+        "time": "2026/12/18 13:43:59",
+        "location": "新北市新店區文中路38號",
+        "longitude": "121.538813333333",
+        "latitude": "24.95582",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231030",
+        "plateNumber": "046-UY",
+        "reportedAt": "2026-12-18T13:43:46+08:00",
+        "location": {
+          "lat": 24.9635666666667,
+          "lng": 121.523528333333,
+          "address": "新北市新店區安康路一段226號"
+        }
+      },
+      "raw": {
+        "lineid": "231030",
+        "car": "046-UY",
+        "time": "2026/12/18 13:43:46",
+        "location": "新北市新店區安康路一段226號",
+        "longitude": "121.523528333333",
+        "latitude": "24.9635666666667",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231023",
+        "plateNumber": "KEG-2910",
+        "reportedAt": "2026-12-18T13:44:02+08:00",
+        "location": {
+          "lat": 24.9562116666667,
+          "lng": 121.5367,
+          "address": "新北市新店區新店路191號"
+        }
+      },
+      "raw": {
+        "lineid": "231023",
+        "car": "KEG-2910",
+        "time": "2026/12/18 13:44:02",
+        "location": "新北市新店區新店路191號",
+        "longitude": "121.5367",
+        "latitude": "24.9562116666667",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231001",
+        "plateNumber": "106-UY",
+        "reportedAt": "2026-12-18T13:44:10+08:00",
+        "location": {
+          "lat": 24.9772516666667,
+          "lng": 121.534641666667,
+          "address": "新北市新店區中正路394號"
+        }
+      },
+      "raw": {
+        "lineid": "231001",
+        "car": "106-UY",
+        "time": "2026/12/18 13:44:10",
+        "location": "新北市新店區中正路394號",
+        "longitude": "121.534641666667",
+        "latitude": "24.9772516666667",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231022",
         "plateNumber": "108-UY",
-        "reportedAt": "2026-12-18T08:19:30+08:00",
+        "reportedAt": "2026-12-18T13:43:50+08:00",
         "location": {
-          "lat": 24.9531166666667,
-          "lng": 121.544211666667,
-          "address": "新北市新店區北宜路一段222號"
+          "lat": 24.9336916666667,
+          "lng": 121.543973333333,
+          "address": "新北市新店區永興路88-1號"
         }
       },
       "raw": {
-        "lineid": "231009",
+        "lineid": "231022",
         "car": "108-UY",
-        "time": "2026/12/18 08:19:30",
-        "location": "新北市新店區北宜路一段222號",
-        "longitude": "121.544211666667",
-        "latitude": "24.9531166666667",
+        "time": "2026/12/18 13:43:50",
+        "location": "新北市新店區永興路88-1號",
+        "longitude": "121.543973333333",
+        "latitude": "24.9336916666667",
         "cityid": "6500600",
         "cityname": "新店區"
       }
     },
     {
       "normalized": {
-        "lineId": "231007",
-        "plateNumber": "KEU-3225",
-        "reportedAt": "2026-12-18T08:19:26+08:00",
+        "lineId": "231016",
+        "plateNumber": "110-UY",
+        "reportedAt": "2026-12-18T13:43:58+08:00",
         "location": {
-          "lat": 24.961105,
-          "lng": 121.530241666667,
-          "address": "新北市新店區安康路一段50號"
+          "lat": 24.951345,
+          "lng": 121.552348333333,
+          "address": "新北市新店區竹林路25巷10號"
         }
       },
       "raw": {
-        "lineid": "231007",
-        "car": "KEU-3225",
-        "time": "2026/12/18 08:19:26",
-        "location": "新北市新店區安康路一段50號",
-        "longitude": "121.530241666667",
-        "latitude": "24.961105",
+        "lineid": "231016",
+        "car": "110-UY",
+        "time": "2026/12/18 13:43:58",
+        "location": "新北市新店區竹林路25巷10號",
+        "longitude": "121.552348333333",
+        "latitude": "24.951345",
         "cityid": "6500600",
         "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231003",
+        "plateNumber": "KEJ-3301",
+        "reportedAt": "2026-12-18T13:43:59+08:00",
+        "location": {
+          "lat": 24.9675133333333,
+          "lng": 121.545005,
+          "address": "新北市新店區中興路一段266-5號"
+        }
+      },
+      "raw": {
+        "lineid": "231003",
+        "car": "KEJ-3301",
+        "time": "2026/12/18 13:43:59",
+        "location": "新北市新店區中興路一段266-5號",
+        "longitude": "121.545005",
+        "latitude": "24.9675133333333",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231032",
+        "plateNumber": "192-VK",
+        "reportedAt": "2026-12-18T13:44:02+08:00",
+        "location": {
+          "lat": 24.96331,
+          "lng": 121.52482,
+          "address": "新北市新店區安康路一段186號"
+        }
+      },
+      "raw": {
+        "lineid": "231032",
+        "car": "192-VK",
+        "time": "2026/12/18 13:44:02",
+        "location": "新北市新店區安康路一段186號",
+        "longitude": "121.52482",
+        "latitude": "24.96331",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231018",
+        "plateNumber": "KED-0672",
+        "reportedAt": "2026-12-18T13:43:55+08:00",
+        "location": {
+          "lat": 24.97583,
+          "lng": 121.533861666667,
+          "address": "新北市新店區百忍街34號"
+        }
+      },
+      "raw": {
+        "lineid": "231018",
+        "car": "KED-0672",
+        "time": "2026/12/18 13:43:55",
+        "location": "新北市新店區百忍街34號",
+        "longitude": "121.533861666667",
+        "latitude": "24.97583",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231026",
+        "plateNumber": "278-BY",
+        "reportedAt": "2026-12-18T13:43:51+08:00",
+        "location": {
+          "lat": 24.9556466666667,
+          "lng": 121.53879,
+          "address": "新北市新店區北宜路一段88號"
+        }
+      },
+      "raw": {
+        "lineid": "231026",
+        "car": "278-BY",
+        "time": "2026/12/18 13:43:51",
+        "location": "新北市新店區北宜路一段88號",
+        "longitude": "121.53879",
+        "latitude": "24.9556466666667",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231029",
+        "plateNumber": "355-BY",
+        "reportedAt": "2026-12-18T13:44:02+08:00",
+        "location": {
+          "lat": 24.9570766666667,
+          "lng": 121.50144,
+          "address": "新北市新店區安康路二段309-1號"
+        }
+      },
+      "raw": {
+        "lineid": "231029",
+        "car": "355-BY",
+        "time": "2026/12/18 13:44:02",
+        "location": "新北市新店區安康路二段309-1號",
+        "longitude": "121.50144",
+        "latitude": "24.9570766666667",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231038",
+        "plateNumber": "3712-VJ",
+        "reportedAt": "2026-12-18T13:43:57+08:00",
+        "location": {
+          "lat": 24.9594383333333,
+          "lng": 121.519616666667,
+          "address": "新北市新店區安華路30巷1號"
+        }
+      },
+      "raw": {
+        "lineid": "231038",
+        "car": "3712-VJ",
+        "time": "2026/12/18 13:43:57",
+        "location": "新北市新店區安華路30巷1號",
+        "longitude": "121.519616666667",
+        "latitude": "24.9594383333333",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231024",
+        "plateNumber": "3713-VJ",
+        "reportedAt": "2026-12-18T13:44:09+08:00",
+        "location": {
+          "lat": 24.96912,
+          "lng": 121.537025,
+          "address": "新北市新店區華興街40號"
+        }
+      },
+      "raw": {
+        "lineid": "231024",
+        "car": "3713-VJ",
+        "time": "2026/12/18 13:44:09",
+        "location": "新北市新店區華興街40號",
+        "longitude": "121.537025",
+        "latitude": "24.96912",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231025",
+        "plateNumber": "4716-K9",
+        "reportedAt": "2026-12-18T13:43:55+08:00",
+        "location": {
+          "lat": 24.9747,
+          "lng": 121.530946666667,
+          "address": "新北市新店區中央路192號"
+        }
+      },
+      "raw": {
+        "lineid": "231025",
+        "car": "4716-K9",
+        "time": "2026/12/18 13:43:55",
+        "location": "新北市新店區中央路192號",
+        "longitude": "121.530946666667",
+        "latitude": "24.9747",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231027",
+        "plateNumber": "4715-K9",
+        "reportedAt": "2026-12-18T13:43:58+08:00",
+        "location": {
+          "lat": 24.95299,
+          "lng": 121.540498333333,
+          "address": "新北市新店區北宜路一段168號"
+        }
+      },
+      "raw": {
+        "lineid": "231027",
+        "car": "4715-K9",
+        "time": "2026/12/18 13:43:58",
+        "location": "新北市新店區北宜路一段168號",
+        "longitude": "121.540498333333",
+        "latitude": "24.95299",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231012",
+        "plateNumber": "KEQ-0350",
+        "reportedAt": "2026-12-18T13:44:08+08:00",
+        "location": {
+          "lat": 24.97166,
+          "lng": 121.545603333333,
+          "address": "新北市新店區德正街27巷27號"
+        }
+      },
+      "raw": {
+        "lineid": "231012",
+        "car": "KEQ-0350",
+        "time": "2026/12/18 13:44:08",
+        "location": "新北市新店區德正街27巷27號",
+        "longitude": "121.545603333333",
+        "latitude": "24.97166",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231010",
+        "plateNumber": "KEG-2823",
+        "reportedAt": "2026-12-18T13:43:59+08:00",
+        "location": {
+          "lat": 24.9749133333333,
+          "lng": 121.536673333333,
+          "address": "新北市新店區中正路309號"
+        }
+      },
+      "raw": {
+        "lineid": "231010",
+        "car": "KEG-2823",
+        "time": "2026/12/18 13:43:59",
+        "location": "新北市新店區中正路309號",
+        "longitude": "121.536673333333",
+        "latitude": "24.9749133333333",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231002",
+        "plateNumber": "618-UM",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 24.9790516666667,
+          "lng": 121.524248333333,
+          "address": "新北市新店區溪園路393號"
+        }
+      },
+      "raw": {
+        "lineid": "231002",
+        "car": "618-UM",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市新店區溪園路393號",
+        "longitude": "121.524248333333",
+        "latitude": "24.9790516666667",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231004",
+        "plateNumber": "619-UM",
+        "reportedAt": "2026-12-18T13:43:50+08:00",
+        "location": {
+          "lat": 24.9714,
+          "lng": 121.542661666667,
+          "address": "新北市新店區北新路二段11號"
+        }
+      },
+      "raw": {
+        "lineid": "231004",
+        "car": "619-UM",
+        "time": "2026/12/18 13:43:50",
+        "location": "新北市新店區北新路二段11號",
+        "longitude": "121.542661666667",
+        "latitude": "24.9714",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231034",
+        "plateNumber": "KEV-8736",
+        "reportedAt": "2026-12-18T13:43:49+08:00",
+        "location": {
+          "lat": 24.94319,
+          "lng": 121.503198333333,
+          "address": "新北市新店區達觀路14巷7號"
+        }
+      },
+      "raw": {
+        "lineid": "231034",
+        "car": "KEV-8736",
+        "time": "2026/12/18 13:43:49",
+        "location": "新北市新店區達觀路14巷7號",
+        "longitude": "121.503198333333",
+        "latitude": "24.94319",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231035",
+        "plateNumber": "KED-0819",
+        "reportedAt": "2026-12-18T13:43:58+08:00",
+        "location": {
+          "lat": 24.9577683333333,
+          "lng": 121.511378333333,
+          "address": "新北市新店區安忠路90-6號"
+        }
+      },
+      "raw": {
+        "lineid": "231035",
+        "car": "KED-0819",
+        "time": "2026/12/18 13:43:58",
+        "location": "新北市新店區安忠路90-6號",
+        "longitude": "121.511378333333",
+        "latitude": "24.9577683333333",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231013",
+        "plateNumber": "719-UM",
+        "reportedAt": "2026-12-18T13:44:07+08:00",
+        "location": {
+          "lat": 24.9820166666667,
+          "lng": 121.538496666667,
+          "address": "新北市新店區二十張路25巷2號"
+        }
+      },
+      "raw": {
+        "lineid": "231013",
+        "car": "719-UM",
+        "time": "2026/12/18 13:44:07",
+        "location": "新北市新店區二十張路25巷2號",
+        "longitude": "121.538496666667",
+        "latitude": "24.9820166666667",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231036",
+        "plateNumber": "KEV-0011",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 24.9572033333333,
+          "lng": 121.474763333333,
+          "address": "新北市新店區安祥路108巷49號"
+        }
+      },
+      "raw": {
+        "lineid": "231036",
+        "car": "KEV-0011",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市新店區安祥路108巷49號",
+        "longitude": "121.474763333333",
+        "latitude": "24.9572033333333",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231037",
+        "plateNumber": "AKT-0513",
+        "reportedAt": "2026-12-18T13:43:30+08:00",
+        "location": {
+          "lat": 24.9493533333333,
+          "lng": 121.484045,
+          "address": "新北市新店區安康路三段359巷12弄25號"
+        }
+      },
+      "raw": {
+        "lineid": "231037",
+        "car": "AKT-0513",
+        "time": "2026/12/18 13:43:30",
+        "location": "新北市新店區安康路三段359巷12弄25號",
+        "longitude": "121.484045",
+        "latitude": "24.9493533333333",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235030",
+        "plateNumber": "003-UY",
+        "reportedAt": "2026-12-18T13:44:01+08:00",
+        "location": {
+          "lat": 25.0035916666667,
+          "lng": 121.50462,
+          "address": "新北市中和區水源路39號"
+        }
+      },
+      "raw": {
+        "lineid": "235030",
+        "car": "003-UY",
+        "time": "2026/12/18 13:44:01",
+        "location": "新北市中和區水源路39號",
+        "longitude": "121.50462",
+        "latitude": "25.0035916666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235003",
+        "plateNumber": "KET-9725",
+        "reportedAt": "2026-12-18T13:43:47+08:00",
+        "location": {
+          "lat": 24.9914683333333,
+          "lng": 121.521568333333,
+          "address": "新北市中和區景平路64巷13弄22號"
+        }
+      },
+      "raw": {
+        "lineid": "235003",
+        "car": "KET-9725",
+        "time": "2026/12/18 13:43:47",
+        "location": "新北市中和區景平路64巷13弄22號",
+        "longitude": "121.521568333333",
+        "latitude": "24.9914683333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235036",
+        "plateNumber": "KEE-1103",
+        "reportedAt": "2026-12-18T13:44:00+08:00",
+        "location": {
+          "lat": 24.9986,
+          "lng": 121.495671666667,
+          "address": "新北市中和區連城路145號"
+        }
+      },
+      "raw": {
+        "lineid": "235036",
+        "car": "KEE-1103",
+        "time": "2026/12/18 13:44:00",
+        "location": "新北市中和區連城路145號",
+        "longitude": "121.495671666667",
+        "latitude": "24.9986",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235029",
+        "plateNumber": "KEV-8750",
+        "reportedAt": "2026-12-18T13:44:01+08:00",
+        "location": {
+          "lat": 25.007065,
+          "lng": 121.499441666667,
+          "address": "新北市中和區勝利路35巷7號"
+        }
+      },
+      "raw": {
+        "lineid": "235029",
+        "car": "KEV-8750",
+        "time": "2026/12/18 13:44:01",
+        "location": "新北市中和區勝利路35巷7號",
+        "longitude": "121.499441666667",
+        "latitude": "25.007065",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235028",
+        "plateNumber": "KEX-0009",
+        "reportedAt": "2026-12-18T13:43:55+08:00",
+        "location": {
+          "lat": 25.00002,
+          "lng": 121.498786666667,
+          "address": "新北市中和區景平路634-11號"
+        }
+      },
+      "raw": {
+        "lineid": "235028",
+        "car": "KEX-0009",
+        "time": "2026/12/18 13:43:55",
+        "location": "新北市中和區景平路634-11號",
+        "longitude": "121.498786666667",
+        "latitude": "25.00002",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235004",
+        "plateNumber": "150-BY",
+        "reportedAt": "2026-12-18T13:44:08+08:00",
+        "location": {
+          "lat": 24.9963716666667,
+          "lng": 121.50884,
+          "address": "新北市中和區保健路44巷31號"
+        }
+      },
+      "raw": {
+        "lineid": "235004",
+        "car": "150-BY",
+        "time": "2026/12/18 13:44:08",
+        "location": "新北市中和區保健路44巷31號",
+        "longitude": "121.50884",
+        "latitude": "24.9963716666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235022",
+        "plateNumber": "151-BY",
+        "reportedAt": "2026-12-18T13:43:45+08:00",
+        "location": {
+          "lat": 24.9944133333333,
+          "lng": 121.478986666667,
+          "address": "新北市中和區連城路573-1號"
+        }
+      },
+      "raw": {
+        "lineid": "235022",
+        "car": "151-BY",
+        "time": "2026/12/18 13:43:45",
+        "location": "新北市中和區連城路573-1號",
+        "longitude": "121.478986666667",
+        "latitude": "24.9944133333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235020",
+        "plateNumber": "KET-9723",
+        "reportedAt": "2026-12-18T13:44:04+08:00",
+        "location": {
+          "lat": 25.01045,
+          "lng": 121.481573333333,
+          "address": "新北市中和區立德街329號"
+        }
+      },
+      "raw": {
+        "lineid": "235020",
+        "car": "KET-9723",
+        "time": "2026/12/18 13:44:04",
+        "location": "新北市中和區立德街329號",
+        "longitude": "121.481573333333",
+        "latitude": "25.01045",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235002",
+        "plateNumber": "185-VK",
+        "reportedAt": "2026-12-18T13:43:56+08:00",
+        "location": {
+          "lat": 24.9944516666667,
+          "lng": 121.519811666667,
+          "address": "新北市中和區自強路60號"
+        }
+      },
+      "raw": {
+        "lineid": "235002",
+        "car": "185-VK",
+        "time": "2026/12/18 13:43:56",
+        "location": "新北市中和區自強路60號",
+        "longitude": "121.519811666667",
+        "latitude": "24.9944516666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235013",
+        "plateNumber": "186-VK",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 24.9944366666667,
+          "lng": 121.507035,
+          "address": "新北市中和區景新街210巷19號"
+        }
+      },
+      "raw": {
+        "lineid": "235013",
+        "car": "186-VK",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市中和區景新街210巷19號",
+        "longitude": "121.507035",
+        "latitude": "24.9944366666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235031",
+        "plateNumber": "255-BX",
+        "reportedAt": "2026-12-18T13:43:57+08:00",
+        "location": {
+          "lat": 24.9981683333333,
+          "lng": 121.483361666667,
+          "address": "新北市中和區新生街220巷1弄11號"
+        }
+      },
+      "raw": {
+        "lineid": "235031",
+        "car": "255-BX",
+        "time": "2026/12/18 13:43:57",
+        "location": "新北市中和區新生街220巷1弄11號",
+        "longitude": "121.483361666667",
+        "latitude": "24.9981683333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235008",
+        "plateNumber": "293-VK",
+        "reportedAt": "2026-12-18T13:43:57+08:00",
+        "location": {
+          "lat": 24.9904783333333,
+          "lng": 121.50002,
+          "address": "新北市中和區中興街169號"
+        }
+      },
+      "raw": {
+        "lineid": "235008",
+        "car": "293-VK",
+        "time": "2026/12/18 13:43:57",
+        "location": "新北市中和區中興街169號",
+        "longitude": "121.50002",
+        "latitude": "24.9904783333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235007",
+        "plateNumber": "352-BY",
+        "reportedAt": "2026-12-18T13:43:43+08:00",
+        "location": {
+          "lat": 24.99386,
+          "lng": 121.52625,
+          "address": "新北市中和區成功路20號"
+        }
+      },
+      "raw": {
+        "lineid": "235007",
+        "car": "352-BY",
+        "time": "2026/12/18 13:43:43",
+        "location": "新北市中和區成功路20號",
+        "longitude": "121.52625",
+        "latitude": "24.99386",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235006",
+        "plateNumber": "KEA-2878",
+        "reportedAt": "2026-12-18T13:44:04+08:00",
+        "location": {
+          "lat": 24.9944816666667,
+          "lng": 121.52593,
+          "address": "新北市中和區秀朗路三段70巷7號"
+        }
+      },
+      "raw": {
+        "lineid": "235006",
+        "car": "KEA-2878",
+        "time": "2026/12/18 13:44:04",
+        "location": "新北市中和區秀朗路三段70巷7號",
+        "longitude": "121.52593",
+        "latitude": "24.9944816666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235014",
+        "plateNumber": "4979-A6",
+        "reportedAt": "2026-12-18T13:43:59+08:00",
+        "location": {
+          "lat": 24.9855816666667,
+          "lng": 121.51346,
+          "address": "新北市中和區景新街496巷28-1號"
+        }
+      },
+      "raw": {
+        "lineid": "235014",
+        "car": "4979-A6",
+        "time": "2026/12/18 13:43:59",
+        "location": "新北市中和區景新街496巷28-1號",
+        "longitude": "121.51346",
+        "latitude": "24.9855816666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235033",
+        "plateNumber": "4980-A6",
+        "reportedAt": "2026-12-18T13:43:42+08:00",
+        "location": {
+          "lat": 24.9980866666667,
+          "lng": 121.501895,
+          "address": "新北市中和區圓通路4號"
+        }
+      },
+      "raw": {
+        "lineid": "235033",
+        "car": "4980-A6",
+        "time": "2026/12/18 13:43:42",
+        "location": "新北市中和區圓通路4號",
+        "longitude": "121.501895",
+        "latitude": "24.9980866666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235034",
+        "plateNumber": "KEX-0397",
+        "reportedAt": "2026-12-18T13:43:44+08:00",
+        "location": {
+          "lat": 24.999245,
+          "lng": 121.502083333333,
+          "address": "新北市中和區南山路13號"
+        }
+      },
+      "raw": {
+        "lineid": "235034",
+        "car": "KEX-0397",
+        "time": "2026/12/18 13:43:44",
+        "location": "新北市中和區南山路13號",
+        "longitude": "121.502083333333",
+        "latitude": "24.999245",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235009",
+        "plateNumber": "565-BX",
+        "reportedAt": "2026-12-18T13:43:58+08:00",
+        "location": {
+          "lat": 24.9915,
+          "lng": 121.511331666667,
+          "address": "新北市中和區興南路一段14號"
+        }
+      },
+      "raw": {
+        "lineid": "235009",
+        "car": "565-BX",
+        "time": "2026/12/18 13:43:58",
+        "location": "新北市中和區興南路一段14號",
+        "longitude": "121.511331666667",
+        "latitude": "24.9915",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235024",
+        "plateNumber": "KED-0823",
+        "reportedAt": "2026-12-18T13:43:50+08:00",
+        "location": {
+          "lat": 25.001955,
+          "lng": 121.475383333333,
+          "address": "新北市中和區民治街25巷1號"
+        }
+      },
+      "raw": {
+        "lineid": "235024",
+        "car": "KED-0823",
+        "time": "2026/12/18 13:43:50",
+        "location": "新北市中和區民治街25巷1號",
+        "longitude": "121.475383333333",
+        "latitude": "25.001955",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235018",
+        "plateNumber": "640-BX",
+        "reportedAt": "2026-12-18T13:43:49+08:00",
+        "location": {
+          "lat": 25.0042183333333,
+          "lng": 121.474055,
+          "address": "新北市中和區民享街29-1號"
+        }
+      },
+      "raw": {
+        "lineid": "235018",
+        "car": "640-BX",
+        "time": "2026/12/18 13:43:49",
+        "location": "新北市中和區民享街29-1號",
+        "longitude": "121.474055",
+        "latitude": "25.0042183333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235011",
+        "plateNumber": "KEV-8751",
+        "reportedAt": "2026-12-18T13:43:36+08:00",
+        "location": {
+          "lat": 24.9864466666667,
+          "lng": 121.505415,
+          "address": "新北市中和區興南路二段34巷26弄2號"
+        }
+      },
+      "raw": {
+        "lineid": "235011",
+        "car": "KEV-8751",
+        "time": "2026/12/18 13:43:36",
+        "location": "新北市中和區興南路二段34巷26弄2號",
+        "longitude": "121.505415",
+        "latitude": "24.9864466666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235010",
+        "plateNumber": "733-UM",
+        "reportedAt": "2026-12-18T13:44:03+08:00",
+        "location": {
+          "lat": 24.9885916666667,
+          "lng": 121.510011666667,
+          "address": "新北市中和區興南路一段85巷8號"
+        }
+      },
+      "raw": {
+        "lineid": "235010",
+        "car": "733-UM",
+        "time": "2026/12/18 13:44:03",
+        "location": "新北市中和區興南路一段85巷8號",
+        "longitude": "121.510011666667",
+        "latitude": "24.9885916666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235035",
+        "plateNumber": "783-BX",
+        "reportedAt": "2026-12-18T13:44:07+08:00",
+        "location": {
+          "lat": 25.006345,
+          "lng": 121.488956666667,
+          "address": "新北市中和區板南路472-1號"
+        }
+      },
+      "raw": {
+        "lineid": "235035",
+        "car": "783-BX",
+        "time": "2026/12/18 13:44:07",
+        "location": "新北市中和區板南路472-1號",
+        "longitude": "121.488956666667",
+        "latitude": "25.006345",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235062",
+        "plateNumber": "399-BY",
+        "reportedAt": "2026-12-18T13:43:49+08:00",
+        "location": {
+          "lat": 24.9967133333333,
+          "lng": 121.506991666667,
+          "address": "新北市中和區景安路79巷21號"
+        }
+      },
+      "raw": {
+        "lineid": "235062",
+        "car": "399-BY",
+        "time": "2026/12/18 13:43:49",
+        "location": "新北市中和區景安路79巷21號",
+        "longitude": "121.506991666667",
+        "latitude": "24.9967133333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235016",
+        "plateNumber": "KEU-6087",
+        "reportedAt": "2026-12-18T13:43:57+08:00",
+        "location": {
+          "lat": 24.97978,
+          "lng": 121.498375,
+          "address": "新北市中和區興南路三段2號"
+        }
+      },
+      "raw": {
+        "lineid": "235016",
+        "car": "KEU-6087",
+        "time": "2026/12/18 13:43:57",
+        "location": "新北市中和區興南路三段2號",
+        "longitude": "121.498375",
+        "latitude": "24.97978",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235017",
+        "plateNumber": "900-TW",
+        "reportedAt": "2026-12-18T13:43:55+08:00",
+        "location": {
+          "lat": 24.9974483333333,
+          "lng": 121.465776666667,
+          "address": "新北市中和區華順街103巷5號"
+        }
+      },
+      "raw": {
+        "lineid": "235017",
+        "car": "900-TW",
+        "time": "2026/12/18 13:43:55",
+        "location": "新北市中和區華順街103巷5號",
+        "longitude": "121.465776666667",
+        "latitude": "24.9974483333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235023",
+        "plateNumber": "911-UM",
+        "reportedAt": "2026-12-18T13:44:07+08:00",
+        "location": {
+          "lat": 24.9891983333333,
+          "lng": 121.490201666667,
+          "address": "新北市中和區圓通路385號"
+        }
+      },
+      "raw": {
+        "lineid": "235023",
+        "car": "911-UM",
+        "time": "2026/12/18 13:44:07",
+        "location": "新北市中和區圓通路385號",
+        "longitude": "121.490201666667",
+        "latitude": "24.9891983333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235001",
+        "plateNumber": "AAC-213",
+        "reportedAt": "2026-12-18T13:44:09+08:00",
+        "location": {
+          "lat": 24.9965466666667,
+          "lng": 121.524005,
+          "address": "新北市中和區秀朗路三段10巷14弄54號"
+        }
+      },
+      "raw": {
+        "lineid": "235001",
+        "car": "AAC-213",
+        "time": "2026/12/18 13:44:09",
+        "location": "新北市中和區秀朗路三段10巷14弄54號",
+        "longitude": "121.524005",
+        "latitude": "24.9965466666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235012",
+        "plateNumber": "KEG-2927",
+        "reportedAt": "2026-12-18T13:43:59+08:00",
+        "location": {
+          "lat": 24.9905333333333,
+          "lng": 121.505908333333,
+          "address": "新北市中和區南山路194號"
+        }
+      },
+      "raw": {
+        "lineid": "235012",
+        "car": "KEG-2927",
+        "time": "2026/12/18 13:43:59",
+        "location": "新北市中和區南山路194號",
+        "longitude": "121.505908333333",
+        "latitude": "24.9905333333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220113",
+        "plateNumber": "KEQ-0205",
+        "reportedAt": "2026-12-18T13:43:23+08:00",
+        "location": {
+          "lat": 25.01968,
+          "lng": 121.470323333333,
+          "address": "新北市板橋區民生路二段120號"
+        }
+      },
+      "raw": {
+        "lineid": "220113",
+        "car": "KEQ-0205",
+        "time": "2026/12/18 13:43:23",
+        "location": "新北市板橋區民生路二段120號",
+        "longitude": "121.470323333333",
+        "latitude": "25.01968",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220023",
+        "plateNumber": "KEX-0365",
+        "reportedAt": "2026-12-18T13:43:54+08:00",
+        "location": {
+          "lat": 25.0111083333333,
+          "lng": 121.450103333333,
+          "address": "新北市板橋區大觀路一段28巷104號"
+        }
+      },
+      "raw": {
+        "lineid": "220023",
+        "car": "KEX-0365",
+        "time": "2026/12/18 13:43:54",
+        "location": "新北市板橋區大觀路一段28巷104號",
+        "longitude": "121.450103333333",
+        "latitude": "25.0111083333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220017",
+        "plateNumber": "AAD-861",
+        "reportedAt": "2026-12-18T13:43:48+08:00",
+        "location": {
+          "lat": 25.005005,
+          "lng": 121.457398333333,
+          "address": "新北市板橋區華興街72號"
+        }
+      },
+      "raw": {
+        "lineid": "220017",
+        "car": "AAD-861",
+        "time": "2026/12/18 13:43:48",
+        "location": "新北市板橋區華興街72號",
+        "longitude": "121.457398333333",
+        "latitude": "25.005005",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220016",
+        "plateNumber": "KEJ-6387",
+        "reportedAt": "2026-12-18T13:43:48+08:00",
+        "location": {
+          "lat": 25.023465,
+          "lng": 121.473841666667,
+          "address": "新北市板橋區萬板路153號"
+        }
+      },
+      "raw": {
+        "lineid": "220016",
+        "car": "KEJ-6387",
+        "time": "2026/12/18 13:43:48",
+        "location": "新北市板橋區萬板路153號",
+        "longitude": "121.473841666667",
+        "latitude": "25.023465",
+        "cityid": "6500100",
+        "cityname": "板橋區"
       }
     },
     {
       "normalized": {
         "lineId": "247013",
         "plateNumber": "KEU-6153",
-        "reportedAt": "2026-12-18T08:19:27+08:00",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
         "location": {
-          "lat": 25.06784,
-          "lng": 121.437873333333,
-          "address": "新北市五股區成泰路一段8巷9-9號"
+          "lat": 25.07768,
+          "lng": 121.46886,
+          "address": "新北市蘆洲區中山二路288號"
         }
       },
       "raw": {
         "lineid": "247013",
         "car": "KEU-6153",
-        "time": "2026/12/18 08:19:27",
-        "location": "新北市五股區成泰路一段8巷9-9號",
-        "longitude": "121.437873333333",
-        "latitude": "25.06784",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市蘆洲區中山二路288號",
+        "longitude": "121.46886",
+        "latitude": "25.07768",
         "cityid": "6501400",
         "cityname": "蘆洲區"
       }
     },
     {
       "normalized": {
-        "lineId": "223007",
-        "plateNumber": "KEE-1105",
-        "reportedAt": "2026-12-18T08:19:12+08:00",
+        "lineId": "247015",
+        "plateNumber": "KEQ-0215",
+        "reportedAt": "2026-12-18T13:43:59+08:00",
         "location": {
-          "lat": 25.0059166666667,
-          "lng": 121.671978333333,
-          "address": "新北市石碇區靜安路一段151號"
+          "lat": 25.0977266666667,
+          "lng": 121.455128333333,
+          "address": "新北市五股區凌雲路一段21號"
         }
       },
       "raw": {
-        "lineid": "223007",
-        "car": "KEE-1105",
-        "time": "2026/12/18 08:19:12",
-        "location": "新北市石碇區靜安路一段151號",
-        "longitude": "121.671978333333",
-        "latitude": "25.0059166666667",
-        "cityid": "6501900",
-        "cityname": "石碇區"
+        "lineid": "247015",
+        "car": "KEQ-0215",
+        "time": "2026/12/18 13:43:59",
+        "location": "新北市五股區凌雲路一段21號",
+        "longitude": "121.455128333333",
+        "latitude": "25.0977266666667",
+        "cityid": "6501400",
+        "cityname": "蘆洲區"
       }
     },
     {
       "normalized": {
-        "lineId": "223001",
-        "plateNumber": "437-BY",
-        "reportedAt": "2026-12-18T08:19:22+08:00",
+        "lineId": "247025",
+        "plateNumber": "KEV-0317",
+        "reportedAt": "2026-12-18T13:43:59+08:00",
         "location": {
-          "lat": 24.9515383333333,
-          "lng": 121.646278333333,
-          "address": "新北市石碇區北宜路五段80號"
+          "lat": 25.07335,
+          "lng": 121.465865,
+          "address": "新北市五股區中興路一段122號"
         }
       },
       "raw": {
-        "lineid": "223001",
-        "car": "437-BY",
-        "time": "2026/12/18 08:19:22",
-        "location": "新北市石碇區北宜路五段80號",
-        "longitude": "121.646278333333",
-        "latitude": "24.9515383333333",
-        "cityid": "6501900",
-        "cityname": "石碇區"
+        "lineid": "247025",
+        "car": "KEV-0317",
+        "time": "2026/12/18 13:43:59",
+        "location": "新北市五股區中興路一段122號",
+        "longitude": "121.465865",
+        "latitude": "25.07335",
+        "cityid": "6501400",
+        "cityname": "蘆洲區"
       }
     },
     {
       "normalized": {
-        "lineId": "223004",
-        "plateNumber": "KEU-3232",
-        "reportedAt": "2026-12-18T08:19:23+08:00",
+        "lineId": "247005",
+        "plateNumber": "KEX-0395",
+        "reportedAt": "2026-12-18T13:44:02+08:00",
         "location": {
-          "lat": 24.9991716666667,
-          "lng": 121.65141,
-          "address": "新北市石碇區外按11-5號"
+          "lat": 25.0823283333333,
+          "lng": 121.461071666667,
+          "address": "新北市蘆洲區中原路21巷5號"
         }
       },
       "raw": {
-        "lineid": "223004",
-        "car": "KEU-3232",
-        "time": "2026/12/18 08:19:23",
-        "location": "新北市石碇區外按11-5號",
-        "longitude": "121.65141",
-        "latitude": "24.9991716666667",
-        "cityid": "6501900",
-        "cityname": "石碇區"
+        "lineid": "247005",
+        "car": "KEX-0395",
+        "time": "2026/12/18 13:44:02",
+        "location": "新北市蘆洲區中原路21巷5號",
+        "longitude": "121.461071666667",
+        "latitude": "25.0823283333333",
+        "cityid": "6501400",
+        "cityname": "蘆洲區"
       }
     },
     {
       "normalized": {
-        "lineId": "227003",
-        "plateNumber": "KEU-5212",
-        "reportedAt": "2026-12-18T08:19:26+08:00",
+        "lineId": "247001",
+        "plateNumber": "KES-6957",
+        "reportedAt": "2026-12-18T13:43:50+08:00",
         "location": {
-          "lat": 25.022485,
-          "lng": 121.822116666667,
-          "address": "新北市雙溪區上林里大瀨10號"
+          "lat": 25.0929783333333,
+          "lng": 121.461038333333,
+          "address": "新北市蘆洲區長榮路709號"
         }
       },
       "raw": {
-        "lineid": "227003",
-        "car": "KEU-5212",
-        "time": "2026/12/18 08:19:26",
-        "location": "新北市雙溪區上林里大瀨10號",
-        "longitude": "121.822116666667",
-        "latitude": "25.022485",
-        "cityid": "6502500",
-        "cityname": "雙溪區"
+        "lineid": "247001",
+        "car": "KES-6957",
+        "time": "2026/12/18 13:43:50",
+        "location": "新北市蘆洲區長榮路709號",
+        "longitude": "121.461038333333",
+        "latitude": "25.0929783333333",
+        "cityid": "6501400",
+        "cityname": "蘆洲區"
       }
     },
     {
       "normalized": {
-        "lineId": "252005",
-        "plateNumber": "KEV-0023",
-        "reportedAt": "2026-12-18T08:19:11+08:00",
+        "lineId": "247027",
+        "plateNumber": "KEU-5222",
+        "reportedAt": "2026-12-18T13:43:51+08:00",
         "location": {
-          "lat": 25.2543516666667,
-          "lng": 121.503098333333,
-          "address": "新北市三芝區中正路三段3號"
+          "lat": 25.09019,
+          "lng": 121.469375,
+          "address": "新北市蘆洲區民族路510號"
         }
       },
       "raw": {
-        "lineid": "252005",
-        "car": "KEV-0023",
-        "time": "2026/12/18 08:19:11",
-        "location": "新北市三芝區中正路三段3號",
-        "longitude": "121.503098333333",
-        "latitude": "25.2543516666667",
+        "lineid": "247027",
+        "car": "KEU-5222",
+        "time": "2026/12/18 13:43:51",
+        "location": "新北市蘆洲區民族路510號",
+        "longitude": "121.469375",
+        "latitude": "25.09019",
+        "cityid": "6501400",
+        "cityname": "蘆洲區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "247003",
+        "plateNumber": "KEJ-3259",
+        "reportedAt": "2026-12-18T13:43:51+08:00",
+        "location": {
+          "lat": 25.0854716666667,
+          "lng": 121.459735,
+          "address": "新北市蘆洲區永康街1巷15號"
+        }
+      },
+      "raw": {
+        "lineid": "247003",
+        "car": "KEJ-3259",
+        "time": "2026/12/18 13:43:51",
+        "location": "新北市蘆洲區永康街1巷15號",
+        "longitude": "121.459735",
+        "latitude": "25.0854716666667",
+        "cityid": "6501400",
+        "cityname": "蘆洲區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220220",
+        "plateNumber": "KEQ-0206",
+        "reportedAt": "2026-12-18T13:43:57+08:00",
+        "location": {
+          "lat": 24.9933366666667,
+          "lng": 121.429796666667,
+          "address": "新北市板橋區大觀路三段212巷72號"
+        }
+      },
+      "raw": {
+        "lineid": "220220",
+        "car": "KEQ-0206",
+        "time": "2026/12/18 13:43:57",
+        "location": "新北市板橋區大觀路三段212巷72號",
+        "longitude": "121.429796666667",
+        "latitude": "24.9933366666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235019",
+        "plateNumber": "251-BX",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 25.00603,
+          "lng": 121.471326666667,
+          "address": "新北市中和區民生街8號"
+        }
+      },
+      "raw": {
+        "lineid": "235019",
+        "car": "251-BX",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市中和區民生街8號",
+        "longitude": "121.471326666667",
+        "latitude": "25.00603",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220114",
+        "plateNumber": "KEJ-3295",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 24.9862733333333,
+          "lng": 121.428276666667,
+          "address": "新北市板橋區篤行路三段47號"
+        }
+      },
+      "raw": {
+        "lineid": "220114",
+        "car": "KEJ-3295",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市板橋區篤行路三段47號",
+        "longitude": "121.428276666667",
+        "latitude": "24.9862733333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "207002",
+        "plateNumber": "KEP-3727",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 25.1558,
+          "lng": 121.645283333333,
+          "address": "新北市萬里區崁腳里崁腳路166號"
+        }
+      },
+      "raw": {
+        "lineid": "207002",
+        "car": "KEP-3727",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市萬里區崁腳里崁腳路166號",
+        "longitude": "121.645283333333",
+        "latitude": "25.1558",
+        "cityid": "6502800",
+        "cityname": "萬里區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "252003",
+        "plateNumber": "KEL-5006",
+        "reportedAt": "2026-12-18T13:43:50+08:00",
+        "location": {
+          "lat": 25.2575266666667,
+          "lng": 121.501253333333,
+          "address": "新北市三芝區育英街27號"
+        }
+      },
+      "raw": {
+        "lineid": "252003",
+        "car": "KEL-5006",
+        "time": "2026/12/18 13:43:50",
+        "location": "新北市三芝區育英街27號",
+        "longitude": "121.501253333333",
+        "latitude": "25.2575266666667",
         "cityid": "6502100",
         "cityname": "三芝區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "207001",
+        "plateNumber": "662-BX",
+        "reportedAt": "2026-12-18T13:44:04+08:00",
+        "location": {
+          "lat": 25.2139966666667,
+          "lng": 121.637568333333,
+          "address": "新北市萬里區磺潭里公館崙21號"
+        }
+      },
+      "raw": {
+        "lineid": "207001",
+        "car": "662-BX",
+        "time": "2026/12/18 13:44:04",
+        "location": "新北市萬里區磺潭里公館崙21號",
+        "longitude": "121.637568333333",
+        "latitude": "25.2139966666667",
+        "cityid": "6502800",
+        "cityname": "萬里區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231005",
+        "plateNumber": "KEX-0507",
+        "reportedAt": "2026-12-18T13:44:02+08:00",
+        "location": {
+          "lat": 24.98061,
+          "lng": 121.547706666667,
+          "address": "新北市新店區寶中路72號"
+        }
+      },
+      "raw": {
+        "lineid": "231005",
+        "car": "KEX-0507",
+        "time": "2026/12/18 13:44:02",
+        "location": "新北市新店區寶中路72號",
+        "longitude": "121.547706666667",
+        "latitude": "24.98061",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220119",
+        "plateNumber": "KEP-3729",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 25.0216466666667,
+          "lng": 121.469316666667,
+          "address": "新北市板橋區民生路二段216號"
+        }
+      },
+      "raw": {
+        "lineid": "220119",
+        "car": "KEP-3729",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市板橋區民生路二段216號",
+        "longitude": "121.469316666667",
+        "latitude": "25.0216466666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "236024",
+        "plateNumber": "KEU-5217",
+        "reportedAt": "2026-12-18T13:43:49+08:00",
+        "location": {
+          "lat": 24.9797866666667,
+          "lng": 121.438528333333,
+          "address": "新北市土城區城林路6巷80號"
+        }
+      },
+      "raw": {
+        "lineid": "236024",
+        "car": "KEU-5217",
+        "time": "2026/12/18 13:43:49",
+        "location": "新北市土城區城林路6巷80號",
+        "longitude": "121.438528333333",
+        "latitude": "24.9797866666667",
+        "cityid": "6501300",
+        "cityname": "土城區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "236029",
+        "plateNumber": "KEV-0016",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 24.97981,
+          "lng": 121.438533333333,
+          "address": "新北市土城區城林路6巷80號"
+        }
+      },
+      "raw": {
+        "lineid": "236029",
+        "car": "KEV-0016",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市土城區城林路6巷80號",
+        "longitude": "121.438533333333",
+        "latitude": "24.97981",
+        "cityid": "6501300",
+        "cityname": "土城區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "236060",
+        "plateNumber": "270-VK",
+        "reportedAt": "2026-12-18T13:43:53+08:00",
+        "location": {
+          "lat": 24.97973,
+          "lng": 121.438648333333,
+          "address": "新北市土城區城林路6巷80號"
+        }
+      },
+      "raw": {
+        "lineid": "236060",
+        "car": "270-VK",
+        "time": "2026/12/18 13:43:53",
+        "location": "新北市土城區城林路6巷80號",
+        "longitude": "121.438648333333",
+        "latitude": "24.97973",
+        "cityid": "6501300",
+        "cityname": "土城區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "242032",
+        "plateNumber": "KEU-6113",
+        "reportedAt": "2026-12-18T13:44:00+08:00",
+        "location": {
+          "lat": 25.0382783333333,
+          "lng": 121.435301666667,
+          "address": "新北市新莊區中正路508巷35弄66-20號"
+        }
+      },
+      "raw": {
+        "lineid": "242032",
+        "car": "KEU-6113",
+        "time": "2026/12/18 13:44:00",
+        "location": "新北市新莊區中正路508巷35弄66-20號",
+        "longitude": "121.435301666667",
+        "latitude": "25.0382783333333",
+        "cityid": "6500500",
+        "cityname": "新莊區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "248019",
+        "plateNumber": "KEG-2911",
+        "reportedAt": "2026-12-18T13:44:01+08:00",
+        "location": {
+          "lat": 25.117165,
+          "lng": 121.432413333333,
+          "address": "新北市五股區凌雲路三段田埔巷1號"
+        }
+      },
+      "raw": {
+        "lineid": "248019",
+        "car": "KEG-2911",
+        "time": "2026/12/18 13:44:01",
+        "location": "新北市五股區凌雲路三段田埔巷1號",
+        "longitude": "121.432413333333",
+        "latitude": "25.117165",
+        "cityid": "6501500",
+        "cityname": "五股區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220027",
+        "plateNumber": "145-BY",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 25.0150883333333,
+          "lng": 121.452415,
+          "address": "新北市板橋區大智街71巷22弄35號"
+        }
+      },
+      "raw": {
+        "lineid": "220027",
+        "car": "145-BY",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市板橋區大智街71巷22弄35號",
+        "longitude": "121.452415",
+        "latitude": "25.0150883333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "231028",
+        "plateNumber": "KEX-0350",
+        "reportedAt": "2026-12-18T13:44:02+08:00",
+        "location": {
+          "lat": 24.9684466666667,
+          "lng": 121.518455,
+          "address": "新北市新店區安和路二段68號"
+        }
+      },
+      "raw": {
+        "lineid": "231028",
+        "car": "KEX-0350",
+        "time": "2026/12/18 13:44:02",
+        "location": "新北市新店區安和路二段68號",
+        "longitude": "121.518455",
+        "latitude": "24.9684466666667",
+        "cityid": "6500600",
+        "cityname": "新店區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220050",
+        "plateNumber": "KEU-6132",
+        "reportedAt": "2026-12-18T13:43:54+08:00",
+        "location": {
+          "lat": 25.024675,
+          "lng": 121.469965,
+          "address": "新北市板橋區莒光路18號"
+        }
+      },
+      "raw": {
+        "lineid": "220050",
+        "car": "KEU-6132",
+        "time": "2026/12/18 13:43:54",
+        "location": "新北市板橋區莒光路18號",
+        "longitude": "121.469965",
+        "latitude": "25.024675",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220029",
+        "plateNumber": "KEU-6123",
+        "reportedAt": "2026-12-18T13:43:52+08:00",
+        "location": {
+          "lat": 25.011235,
+          "lng": 121.453065,
+          "address": "新北市板橋區光華街13巷29號"
+        }
+      },
+      "raw": {
+        "lineid": "220029",
+        "car": "KEU-6123",
+        "time": "2026/12/18 13:43:52",
+        "location": "新北市板橋區光華街13巷29號",
+        "longitude": "121.453065",
+        "latitude": "25.011235",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220032",
+        "plateNumber": "KEJ-6629",
+        "reportedAt": "2026-12-18T13:44:03+08:00",
+        "location": {
+          "lat": 25.001235,
+          "lng": 121.441621666667,
+          "address": "新北市板橋區大觀路二段174巷102弄19-1號"
+        }
+      },
+      "raw": {
+        "lineid": "220032",
+        "car": "KEJ-6629",
+        "time": "2026/12/18 13:44:03",
+        "location": "新北市板橋區大觀路二段174巷102弄19-1號",
+        "longitude": "121.441621666667",
+        "latitude": "25.001235",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220107",
+        "plateNumber": "KEU-6121",
+        "reportedAt": "2026-12-18T13:43:34+08:00",
+        "location": {
+          "lat": 25.0035166666667,
+          "lng": 121.445635,
+          "address": "新北市板橋區大觀路二段22巷19號"
+        }
+      },
+      "raw": {
+        "lineid": "220107",
+        "car": "KEU-6121",
+        "time": "2026/12/18 13:43:34",
+        "location": "新北市板橋區大觀路二段22巷19號",
+        "longitude": "121.445635",
+        "latitude": "25.0035166666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220117",
+        "plateNumber": "276-BY",
+        "reportedAt": "2026-12-18T13:44:01+08:00",
+        "location": {
+          "lat": 25.0014116666667,
+          "lng": 121.459196666667,
+          "address": "新北市板橋區四川路一段246號"
+        }
+      },
+      "raw": {
+        "lineid": "220117",
+        "car": "276-BY",
+        "time": "2026/12/18 13:44:01",
+        "location": "新北市板橋區四川路一段246號",
+        "longitude": "121.459196666667",
+        "latitude": "25.0014116666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220001",
+        "plateNumber": "KES-6955",
+        "reportedAt": "2026-12-18T13:43:56+08:00",
+        "location": {
+          "lat": 25.0184633333333,
+          "lng": 121.471908333333,
+          "address": "新北市板橋區民生路二段80號"
+        }
+      },
+      "raw": {
+        "lineid": "220001",
+        "car": "KES-6955",
+        "time": "2026/12/18 13:43:56",
+        "location": "新北市板橋區民生路二段80號",
+        "longitude": "121.471908333333",
+        "latitude": "25.0184633333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220034",
+        "plateNumber": "KES-6953",
+        "reportedAt": "2026-12-18T13:43:48+08:00",
+        "location": {
+          "lat": 25.00339,
+          "lng": 121.452816666667,
+          "address": "新北市板橋區華東街328號"
+        }
+      },
+      "raw": {
+        "lineid": "220034",
+        "car": "KES-6953",
+        "time": "2026/12/18 13:43:48",
+        "location": "新北市板橋區華東街328號",
+        "longitude": "121.452816666667",
+        "latitude": "25.00339",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220002",
+        "plateNumber": "283-VK",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 24.9991333333333,
+          "lng": 121.45284,
+          "address": "新北市板橋區南雅南路二段120-13號"
+        }
+      },
+      "raw": {
+        "lineid": "220002",
+        "car": "283-VK",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市板橋區南雅南路二段120-13號",
+        "longitude": "121.45284",
+        "latitude": "24.9991333333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220104",
+        "plateNumber": "KEX-0767",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 25.01674,
+          "lng": 121.45197,
+          "address": "新北市板橋區南雅西路二段301巷34號"
+        }
+      },
+      "raw": {
+        "lineid": "220104",
+        "car": "KEX-0767",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市板橋區南雅西路二段301巷34號",
+        "longitude": "121.45197",
+        "latitude": "25.01674",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220020",
+        "plateNumber": "287-VK",
+        "reportedAt": "2026-12-18T13:44:03+08:00",
+        "location": {
+          "lat": 24.9933883333333,
+          "lng": 121.43358,
+          "address": "新北市板橋區金門街49-1號"
+        }
+      },
+      "raw": {
+        "lineid": "220020",
+        "car": "287-VK",
+        "time": "2026/12/18 13:44:03",
+        "location": "新北市板橋區金門街49-1號",
+        "longitude": "121.43358",
+        "latitude": "24.9933883333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220039",
+        "plateNumber": "KEU-5220",
+        "reportedAt": "2026-12-18T13:44:04+08:00",
+        "location": {
+          "lat": 25.0258716666667,
+          "lng": 121.46571,
+          "address": "新北市板橋區民有街44號"
+        }
+      },
+      "raw": {
+        "lineid": "220039",
+        "car": "KEU-5220",
+        "time": "2026/12/18 13:44:04",
+        "location": "新北市板橋區民有街44號",
+        "longitude": "121.46571",
+        "latitude": "25.0258716666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220009",
+        "plateNumber": "293-UM",
+        "reportedAt": "2026-12-18T13:43:54+08:00",
+        "location": {
+          "lat": 25.0186433333333,
+          "lng": 121.470765,
+          "address": "新北市板橋區民生路二段123號"
+        }
+      },
+      "raw": {
+        "lineid": "220009",
+        "car": "293-UM",
+        "time": "2026/12/18 13:43:54",
+        "location": "新北市板橋區民生路二段123號",
+        "longitude": "121.470765",
+        "latitude": "25.0186433333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220010",
+        "plateNumber": "295-UM",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 25.0153133333333,
+          "lng": 121.472405,
+          "address": "新北市板橋區中山路二段25號"
+        }
+      },
+      "raw": {
+        "lineid": "220010",
+        "car": "295-UM",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市板橋區中山路二段25號",
+        "longitude": "121.472405",
+        "latitude": "25.0153133333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220115",
+        "plateNumber": "303-R5",
+        "reportedAt": "2026-12-18T13:44:01+08:00",
+        "location": {
+          "lat": 24.9969016666667,
+          "lng": 121.442383333333,
+          "address": "新北市板橋區大觀路二段265巷68號"
+        }
+      },
+      "raw": {
+        "lineid": "220115",
+        "car": "303-R5",
+        "time": "2026/12/18 13:44:01",
+        "location": "新北市板橋區大觀路二段265巷68號",
+        "longitude": "121.442383333333",
+        "latitude": "24.9969016666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220041",
+        "plateNumber": "307-R5",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 25.018095,
+          "lng": 121.46459,
+          "address": "新北市板橋區文化路一段102號"
+        }
+      },
+      "raw": {
+        "lineid": "220041",
+        "car": "307-R5",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市板橋區文化路一段102號",
+        "longitude": "121.46459",
+        "latitude": "25.018095",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220003",
+        "plateNumber": "KEE-1102",
+        "reportedAt": "2026-12-18T13:44:03+08:00",
+        "location": {
+          "lat": 25.0026083333333,
+          "lng": 121.464203333333,
+          "address": "新北市板橋區忠孝路181號"
+        }
+      },
+      "raw": {
+        "lineid": "220003",
+        "car": "KEE-1102",
+        "time": "2026/12/18 13:44:03",
+        "location": "新北市板橋區忠孝路181號",
+        "longitude": "121.464203333333",
+        "latitude": "25.0026083333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220043",
+        "plateNumber": "KES-6950",
+        "reportedAt": "2026-12-18T13:44:02+08:00",
+        "location": {
+          "lat": 25.0248716666667,
+          "lng": 121.467885,
+          "address": "新北市板橋區民生路三段34號"
+        }
+      },
+      "raw": {
+        "lineid": "220043",
+        "car": "KES-6950",
+        "time": "2026/12/18 13:44:02",
+        "location": "新北市板橋區民生路三段34號",
+        "longitude": "121.467885",
+        "latitude": "25.0248716666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220110",
+        "plateNumber": "491-VK",
+        "reportedAt": "2026-12-18T13:44:07+08:00",
+        "location": {
+          "lat": 25.029715,
+          "lng": 121.472175,
+          "address": "新北市板橋區文化路二段315號"
+        }
+      },
+      "raw": {
+        "lineid": "220110",
+        "car": "491-VK",
+        "time": "2026/12/18 13:44:07",
+        "location": "新北市板橋區文化路二段315號",
+        "longitude": "121.472175",
+        "latitude": "25.029715",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220013",
+        "plateNumber": "073-UY",
+        "reportedAt": "2026-12-18T13:44:02+08:00",
+        "location": {
+          "lat": 25.0073066666667,
+          "lng": 121.461408333333,
+          "address": "新北市板橋區館前東路74號"
+        }
+      },
+      "raw": {
+        "lineid": "220013",
+        "car": "073-UY",
+        "time": "2026/12/18 13:44:02",
+        "location": "新北市板橋區館前東路74號",
+        "longitude": "121.461408333333",
+        "latitude": "25.0073066666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220046",
+        "plateNumber": "KEU-6119",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 25.0228866666667,
+          "lng": 121.468283333333,
+          "address": "新北市板橋區民生路二段236號"
+        }
+      },
+      "raw": {
+        "lineid": "220046",
+        "car": "KEU-6119",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市板橋區民生路二段236號",
+        "longitude": "121.468283333333",
+        "latitude": "25.0228866666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220019",
+        "plateNumber": "KEP-3725",
+        "reportedAt": "2026-12-18T13:43:42+08:00",
+        "location": {
+          "lat": 25.003055,
+          "lng": 121.459895,
+          "address": "新北市板橋區四川路一段168號"
+        }
+      },
+      "raw": {
+        "lineid": "220019",
+        "car": "KEP-3725",
+        "time": "2026/12/18 13:43:42",
+        "location": "新北市板橋區四川路一段168號",
+        "longitude": "121.459895",
+        "latitude": "25.003055",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220111",
+        "plateNumber": "609-BX",
+        "reportedAt": "2026-12-18T13:43:53+08:00",
+        "location": {
+          "lat": 25.0202266666667,
+          "lng": 121.470223333333,
+          "address": "新北市板橋區民生路二段188號"
+        }
+      },
+      "raw": {
+        "lineid": "220111",
+        "car": "609-BX",
+        "time": "2026/12/18 13:43:53",
+        "location": "新北市板橋區民生路二段188號",
+        "longitude": "121.470223333333",
+        "latitude": "25.0202266666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220040",
+        "plateNumber": "637-BX",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 25.0218333333333,
+          "lng": 121.4717,
+          "address": "新北市板橋區莊敬路221號"
+        }
+      },
+      "raw": {
+        "lineid": "220040",
+        "car": "637-BX",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市板橋區莊敬路221號",
+        "longitude": "121.4717",
+        "latitude": "25.0218333333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220005",
+        "plateNumber": "KEG-2071",
+        "reportedAt": "2026-12-18T13:43:58+08:00",
+        "location": {
+          "lat": 25.0073016666667,
+          "lng": 121.460968333333,
+          "address": "新北市板橋區館前東路39號"
+        }
+      },
+      "raw": {
+        "lineid": "220005",
+        "car": "KEG-2071",
+        "time": "2026/12/18 13:43:58",
+        "location": "新北市板橋區館前東路39號",
+        "longitude": "121.460968333333",
+        "latitude": "25.0073016666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220112",
+        "plateNumber": "KES-6952",
+        "reportedAt": "2026-12-18T13:44:06+08:00",
+        "location": {
+          "lat": 25.01424,
+          "lng": 121.467668333333,
+          "address": "新北市板橋區漢生東路129號"
+        }
+      },
+      "raw": {
+        "lineid": "220112",
+        "car": "KES-6952",
+        "time": "2026/12/18 13:44:06",
+        "location": "新北市板橋區漢生東路129號",
+        "longitude": "121.467668333333",
+        "latitude": "25.01424",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220051",
+        "plateNumber": "KEA-2699",
+        "reportedAt": "2026-12-18T13:43:57+08:00",
+        "location": {
+          "lat": 25.021715,
+          "lng": 121.471588333333,
+          "address": "新北市板橋區萬板路53巷2號"
+        }
+      },
+      "raw": {
+        "lineid": "220051",
+        "car": "KEA-2699",
+        "time": "2026/12/18 13:43:57",
+        "location": "新北市板橋區萬板路53巷2號",
+        "longitude": "121.471588333333",
+        "latitude": "25.021715",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220108",
+        "plateNumber": "KEV-8230",
+        "reportedAt": "2026-12-18T13:43:48+08:00",
+        "location": {
+          "lat": 25.0072516666667,
+          "lng": 121.457443333333,
+          "address": "新北市板橋區館前西路90號"
+        }
+      },
+      "raw": {
+        "lineid": "220108",
+        "car": "KEV-8230",
+        "time": "2026/12/18 13:43:48",
+        "location": "新北市板橋區館前西路90號",
+        "longitude": "121.457443333333",
+        "latitude": "25.0072516666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220047",
+        "plateNumber": "KEX-0769",
+        "reportedAt": "2026-12-18T13:44:05+08:00",
+        "location": {
+          "lat": 25.0222733333333,
+          "lng": 121.471051666667,
+          "address": "新北市板橋區民生路二段226巷31弄4號"
+        }
+      },
+      "raw": {
+        "lineid": "220047",
+        "car": "KEX-0769",
+        "time": "2026/12/18 13:44:05",
+        "location": "新北市板橋區民生路二段226巷31弄4號",
+        "longitude": "121.471051666667",
+        "latitude": "25.0222733333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220022",
+        "plateNumber": "895-R6",
+        "reportedAt": "2026-12-18T13:43:58+08:00",
+        "location": {
+          "lat": 25.0081066666667,
+          "lng": 121.457078333333,
+          "address": "新北市板橋區南門街65號"
+        }
+      },
+      "raw": {
+        "lineid": "220022",
+        "car": "895-R6",
+        "time": "2026/12/18 13:43:58",
+        "location": "新北市板橋區南門街65號",
+        "longitude": "121.457078333333",
+        "latitude": "25.0081066666667",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220052",
+        "plateNumber": "KEU-6125",
+        "reportedAt": "2026-12-18T13:43:55+08:00",
+        "location": {
+          "lat": 25.018335,
+          "lng": 121.468486666667,
+          "address": "新北市板橋區介壽街84巷58號"
+        }
+      },
+      "raw": {
+        "lineid": "220052",
+        "car": "KEU-6125",
+        "time": "2026/12/18 13:43:55",
+        "location": "新北市板橋區介壽街84巷58號",
+        "longitude": "121.468486666667",
+        "latitude": "25.018335",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235032",
+        "plateNumber": "KEA-2873",
+        "reportedAt": "2026-12-18T13:44:08+08:00",
+        "location": {
+          "lat": 24.9945733333333,
+          "lng": 121.497311666667,
+          "address": "新北市中和區圓通路189號"
+        }
+      },
+      "raw": {
+        "lineid": "235032",
+        "car": "KEA-2873",
+        "time": "2026/12/18 13:44:08",
+        "location": "新北市中和區圓通路189號",
+        "longitude": "121.497311666667",
+        "latitude": "24.9945733333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235025",
+        "plateNumber": "KEA-2875",
+        "reportedAt": "2026-12-18T13:44:03+08:00",
+        "location": {
+          "lat": 25.00201,
+          "lng": 121.474658333333,
+          "address": "新北市中和區民享街79巷5號"
+        }
+      },
+      "raw": {
+        "lineid": "235025",
+        "car": "KEA-2875",
+        "time": "2026/12/18 13:44:03",
+        "location": "新北市中和區民享街79巷5號",
+        "longitude": "121.474658333333",
+        "latitude": "25.00201",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235027",
+        "plateNumber": "KEQ-0333",
+        "reportedAt": "2026-12-18T13:43:59+08:00",
+        "location": {
+          "lat": 24.995765,
+          "lng": 121.489761666667,
+          "address": "新北市中和區錦和路168號"
+        }
+      },
+      "raw": {
+        "lineid": "235027",
+        "car": "KEQ-0333",
+        "time": "2026/12/18 13:43:59",
+        "location": "新北市中和區錦和路168號",
+        "longitude": "121.489761666667",
+        "latitude": "24.995765",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "247019",
+        "plateNumber": "KEG-2056",
+        "reportedAt": "2026-12-18T13:44:00+08:00",
+        "location": {
+          "lat": 25.099835,
+          "lng": 121.463361666667,
+          "address": "新北市蘆洲區環堤大道396號"
+        }
+      },
+      "raw": {
+        "lineid": "247019",
+        "car": "KEG-2056",
+        "time": "2026/12/18 13:44:00",
+        "location": "新北市蘆洲區環堤大道396號",
+        "longitude": "121.463361666667",
+        "latitude": "25.099835",
+        "cityid": "6501400",
+        "cityname": "蘆洲區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "220014",
+        "plateNumber": "KEJ-3256",
+        "reportedAt": "2026-12-18T13:43:58+08:00",
+        "location": {
+          "lat": 25.0157383333333,
+          "lng": 121.47303,
+          "address": "新北市板橋區中山路二段37號"
+        }
+      },
+      "raw": {
+        "lineid": "220014",
+        "car": "KEJ-3256",
+        "time": "2026/12/18 13:43:58",
+        "location": "新北市板橋區中山路二段37號",
+        "longitude": "121.47303",
+        "latitude": "25.0157383333333",
+        "cityid": "6500100",
+        "cityname": "板橋區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235021",
+        "plateNumber": "KEU-6091",
+        "reportedAt": "2026-12-18T13:43:57+08:00",
+        "location": {
+          "lat": 24.9985766666667,
+          "lng": 121.4788,
+          "address": "新北市中和區民利街63號"
+        }
+      },
+      "raw": {
+        "lineid": "235021",
+        "car": "KEU-6091",
+        "time": "2026/12/18 13:43:57",
+        "location": "新北市中和區民利街63號",
+        "longitude": "121.4788",
+        "latitude": "24.9985766666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235026",
+        "plateNumber": "KEU-3213",
+        "reportedAt": "2026-12-18T13:44:07+08:00",
+        "location": {
+          "lat": 25.0025566666667,
+          "lng": 121.493565,
+          "address": "新北市中和區中山路二段344號"
+        }
+      },
+      "raw": {
+        "lineid": "235026",
+        "car": "KEU-3213",
+        "time": "2026/12/18 13:44:07",
+        "location": "新北市中和區中山路二段344號",
+        "longitude": "121.493565",
+        "latitude": "25.0025566666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235005",
+        "plateNumber": "KEU-3297",
+        "reportedAt": "2026-12-18T13:44:02+08:00",
+        "location": {
+          "lat": 25.0032283333333,
+          "lng": 121.513421666667,
+          "address": "新北市中和區中安街16號"
+        }
+      },
+      "raw": {
+        "lineid": "235005",
+        "car": "KEU-3297",
+        "time": "2026/12/18 13:44:02",
+        "location": "新北市中和區中安街16號",
+        "longitude": "121.513421666667",
+        "latitude": "25.0032283333333",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "235015",
+        "plateNumber": "KEA-2876",
+        "reportedAt": "2026-12-18T13:43:55+08:00",
+        "location": {
+          "lat": 24.9835566666667,
+          "lng": 121.510063333333,
+          "address": "新北市中和區忠孝街19巷24-1號"
+        }
+      },
+      "raw": {
+        "lineid": "235015",
+        "car": "KEA-2876",
+        "time": "2026/12/18 13:43:55",
+        "location": "新北市中和區忠孝街19巷24-1號",
+        "longitude": "121.510063333333",
+        "latitude": "24.9835566666667",
+        "cityid": "6500300",
+        "cityname": "中和區"
+      }
+    },
+    {
+      "normalized": {
+        "lineId": "236032",
+        "plateNumber": "KEV-0311",
+        "reportedAt": "2026-12-18T13:43:58+08:00",
+        "location": {
+          "lat": 24.9798,
+          "lng": 121.438523333333,
+          "address": "新北市土城區城林路6巷80號"
+        }
+      },
+      "raw": {
+        "lineid": "236032",
+        "car": "KEV-0311",
+        "time": "2026/12/18 13:43:58",
+        "location": "新北市土城區城林路6巷80號",
+        "longitude": "121.438523333333",
+        "latitude": "24.9798",
+        "cityid": "6501300",
+        "cityname": "土城區"
       }
     }
   ]
