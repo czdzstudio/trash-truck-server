@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:18:54.173Z",
+  "generatedAt": "2026-12-29T17:43:49.610Z",
   "cities": {
     "taichung": {
       "cityName": "台中市",
@@ -43,11 +43,11 @@
       "updateFrequencyMinutes": 30,
       "sourceDatasetUrl": "https://data.gov.tw/dataset/122972",
       "licenseNote": "資料來源：新北市政府環境保護局（政府資料開放授權條款-第1版）",
-      "lastSuccessAt": "2026-12-29T09:52:24.253Z",
+      "lastSuccessAt": "2026-12-29T17:43:49.610Z",
       "lastFailureAt": "2026-09-22T12:22:24.780Z",
       "lastFailureReason": "FETCH_FAILED: ",
-      "recordCount": 150,
-      "latestSourceTime": "2026-12-29T17:51:38+08:00"
+      "recordCount": 1,
+      "latestSourceTime": "2026-12-29T23:38:08+08:00"
     }
   }
 }
